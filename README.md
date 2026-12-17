@@ -1,6 +1,6 @@
 # Guillermo Barbeito — IT Support / Product Support / Technical Operations
 
-Perfil técnico público de Guillermo Barbeito, Ingeniero en Informática en Montevideo, Uruguay.
+Perfil técnico público de Guillermo Barbeito, profesional de soporte técnico en Montevideo, Uruguay.
 
 [English version](README.en.md)
 
@@ -12,7 +12,7 @@ Perfil técnico público de Guillermo Barbeito, Ingeniero en Informática en Mon
 
 ## Perfil profesional
 
-Ingeniero en Informática con experiencia en soporte técnico, service desk, soporte de producto, gestión de producto y operaciones IT. Su trabajo se concentra en diagnosticar problemas, asistir a usuarios, documentar soluciones y mejorar procesos entre personas y sistemas.
+Profesional de soporte técnico con experiencia en soporte técnico, service desk, soporte de producto, gestión de producto y operaciones IT. Su trabajo se concentra en diagnosticar problemas, asistir a usuarios, documentar soluciones y mejorar procesos entre personas y sistemas.
 
 Actualmente trabaja de forma remota en **RyC Consultores** en **Software Development & Technical Support**.
 
